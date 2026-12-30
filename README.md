@@ -1,4 +1,5 @@
 # Knowledge Journal
+# ⚠️ I’m archiving this project because a simple prompt produces better results for science topics than manual annotation does.
 
 My Knowledge Journal is a structured collection of notes on engineering, programming, artificial intelligence, mathematics, economics, and other related fields.
 
